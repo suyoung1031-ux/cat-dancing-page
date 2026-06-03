@@ -1,0 +1,42 @@
+@keyframes dance {
+  0%   { transform: translateY(0)    rotate(0deg)   scale(1); }
+  10%  { transform: translateY(-18px) rotate(-8deg)  scale(1.05); }
+  20%  { transform: translateY(-10px) rotate(8deg)   scale(1.08); }
+  30%  { transform: translateY(-22px) rotate(-5deg)  scale(1.04); }
+  40%  { transform: translateY(-8px)  rotate(10deg)  scale(1.07); }
+  50%  { transform: translateY(-25px) rotate(0deg)   scale(1.1); }
+  60%  { transform: translateY(-8px)  rotate(-10deg) scale(1.07); }
+  70%  { transform: translateY(-22px) rotate(5deg)   scale(1.04); }
+  80%  { transform: translateY(-10px) rotate(-8deg)  scale(1.08); }
+  90%  { transform: translateY(-18px) rotate(8deg)   scale(1.05); }
+  100% { transform: translateY(0)    rotate(0deg)   scale(1); }
+}
+
+@keyframes sway {
+  0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(-12deg); }
+  50%  { transform: rotate(0deg); }
+  75%  { transform: rotate(12deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes floatNote {
+  0%   { opacity: 0;   transform: translateY(0)   scale(0.5); }
+  30%  { opacity: 1;   transform: translateY(-20px) scale(1); }
+  100% { opacity: 0;   transform: translateY(-80px) scale(0.8); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+  50%       { opacity: 1; transform: scale(1) rotate(180deg); }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 200, 100, 0.3); }
+  50%       { box-shadow: 0 0 40px rgba(255, 200, 100, 0.7); }
+}
+
+@keyframes bgPulse {
+  0%, 100% { opacity: 0.6; }
+  50%       { opacity: 1; }
+}
